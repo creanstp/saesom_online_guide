@@ -938,7 +938,7 @@ body .gB .bot2 .warn b{display:block;color:var(--main);margin-bottom:4px}
 body .gB .bot2 .go{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 22px;border-radius:999px;background:var(--main);color:#fff;font-weight:700;font-size:15px;text-decoration:none}
 body .gB .bot2 .go:hover{filter:brightness(.92)}
 body .gB .bot2 .bs{margin:10px 0 0;font-size:13px;color:var(--sub)}
-</style>
+body .ixx a i{display:inline-flex;align-items:center;justify-content:flex-start;color:var(--wine,#7d2848)}body .ixx a i svg{display:block}body .ixx .xa{margin-left:5px;font-size:.85em;color:var(--wine,#7d2848);opacity:.8}</style>
 </head>
 <body>
 <nav class="idxA" aria-label="온라인 학사 가이드 목차"><div class="ixbar"><button type="button" class="ixt" aria-expanded="false" aria-controls="ixp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>목차<span class="car" aria-hidden="true"></span></button><a class="ixtt" href="https://www.dongduk.ac.kr" target="_blank" rel="noopener" title="강의시간표 (새 창)"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 7.8h15M7.5 7.8v9.2M12.5 7.8v9.2M6.5 2v3M13.5 2v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="tl">강의시간표</span><span class="ts">시간표</span><span class="ext" aria-hidden="true">↗</span></a><p class="ixc" aria-live="polite"></p><div class="ixn" aria-label="장 이동"></div></div><div class="ixp" id="ixp" hidden><ol id="idxlist"></ol></div></nav>
@@ -1828,24 +1828,6 @@ body .gB .bot2 .bs{margin:10px 0 0;font-size:13px;color:var(--sub)}
  <footer>동덕여자대학교 미래성과전략실 · 서울특별시 성북구 화랑로13길 60 본관 416호</footer>
 </div></div>
 </main>
-<!-- 부록 5 동덕여대 학사제도 챗봇 (사용자 요청 2026-12-19, 꿀팁 페이지 02 꼭지와 같은 내용) -->
-<main class="view ch" id="v-x8">
-<div class="upper"><div class="wrap">
- <section class="hero">
-  <div>
-   <p class="num">부록 5</p>
-   <h1>알아두면 좋은 솜솜생활 꿀팁</h1>
-  </div>
-  <div class="photo wide"><img src="photos/v-x8.jpg" alt="동덕여자대학교 캠퍼스 풍경" loading="lazy"></div>
- </section>
-</div></div>
-<div class="lower"><div class="wrap">
- <p class="lk0">학교생활에 꼭 필요한 정보를 한곳에 모아 둔 페이지예요.<br><b>주요 시스템 및 어플</b>, <b>동덕여대 학사제도 챗봇</b>, <b>전공별 학위</b>, <b>전공별 졸업 후 진로분야</b>, <b>식당메뉴</b>를 볼 수 있어요.</p>
- <p class="lk1"><a class="go1" href="https://creanstp.github.io/somsom_tips/" target="_blank" rel="noopener">솜솜생활 꿀팁 바로가기 <span aria-hidden="true">↗</span></a></p>
- <nav class="pager" aria-label="장 이동"></nav>
- <footer>동덕여자대학교 미래성과전략실 · 서울특별시 성북구 화랑로13길 60 본관 416호</footer>
-</div></div>
-</main>
 
 </div>
 
@@ -2182,9 +2164,10 @@ body .gB .bot2 .bs{margin:10px 0 0;font-size:13px;color:var(--sub)}
 {
  // 통합본 공통: 장 목록(전공이수 01~06 + 수강신청 07~16 + 부록 1·2 전체 교육과정), 상단 탭, 장 이동, 표지 검색
  const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
- const CH=[["00", "표지", "cover", "v-cover"], ["01", "전공자율선택제학부 전공선택", "chapter-01", "v-ch1"], ["02", "제2전공 의무", "chapter-02", "v-ch2"], ["03", "전공이수 기준", "chapter-03", "v-ch2b"], ["04", "교양이수 기준", "chapter-04", "v-ch3"], ["05", "수강신청 일반", "chapter-05", "v-s1"], ["06", "교양필수", "chapter-06", "v-s2"], ["07", "교양선택", "chapter-07", "v-s3"], ["08", "전공", "chapter-08", "v-s4"], ["09", "전공진로탐색 교과목", "chapter-09", "v-s5"], ["10", "전공자율선택제학부의 수강신청", "chapter-10", "v-s6"], ["11", "복수전공 관련 수강신청", "chapter-11", "v-s7"], ["12", "수강신청 실제", "chapter-12", "v-s8"], ["13", "수강신청 전공별 유의사항", "chapter-13", "v-s9b"], ["14", "수강신청 기타", "chapter-14", "v-s9"], ["부록 1", "2027학번 전공 교육과정", "appendix-1", "v-c1"], ["부록 2", "2027학번 기준 코드쉐어링 교과목", "appendix-2", "v-c2"], ["부록 3", "연계전공 안내", "appendix-3", "v-ch4"], ["부록 4", "전공별 문의처", "appendix-4", "v-s10"], ["부록 5", "알아두면 좋은 솜솜생활 꿀팁", "appendix-5", "v-x8"]]; // [번호, 제목, 해시, 화면 id]
+ const CH=[["00", "표지", "cover", "v-cover"], ["01", "전공자율선택제학부 전공선택", "chapter-01", "v-ch1"], ["02", "제2전공 의무", "chapter-02", "v-ch2"], ["03", "전공이수 기준", "chapter-03", "v-ch2b"], ["04", "교양이수 기준", "chapter-04", "v-ch3"], ["05", "수강신청 일반", "chapter-05", "v-s1"], ["06", "교양필수", "chapter-06", "v-s2"], ["07", "교양선택", "chapter-07", "v-s3"], ["08", "전공", "chapter-08", "v-s4"], ["09", "전공진로탐색 교과목", "chapter-09", "v-s5"], ["10", "전공자율선택제학부의 수강신청", "chapter-10", "v-s6"], ["11", "복수전공 관련 수강신청", "chapter-11", "v-s7"], ["12", "수강신청 실제", "chapter-12", "v-s8"], ["13", "수강신청 전공별 유의사항", "chapter-13", "v-s9b"], ["14", "수강신청 기타", "chapter-14", "v-s9"], ["부록 1", "2027학번 전공 교육과정", "appendix-1", "v-c1"], ["부록 2", "2027학번 기준 코드쉐어링 교과목", "appendix-2", "v-c2"], ["부록 3", "연계전공 안내", "appendix-3", "v-ch4"], ["부록 4", "전공별 문의처", "appendix-4", "v-s10"]]; // [번호, 제목, 해시, 화면 id]
  const DOCT="2027학년도 신입생 온라인 학사 가이드";
  const lab=c=>c[0]?c[0]+' '+c[1]:c[1];
+ const EXT='<li class="ixx"><a href="https://creanstp.github.io/somsom_tips/" target="_blank" rel="noopener"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></i>알아두면 좋은 솜솜생활 꿀팁<span class="xa" aria-hidden="true">↗</span></a></li>';
  // 장 이동(이전·다음)
  // 장 이동(이전·다음)은 화면 맨 위 목차 줄 오른쪽에 (사용자 요청 2026-12-06). 장 아래쪽 이동 줄은 없앰
  const ixn=document.querySelector('.ixn');
@@ -2200,7 +2183,7 @@ body .gB .bot2 .bs{margin:10px 0 0;font-size:13px;color:var(--sub)}
   document.title=i?lab(CH[i])+' · '+DOCT.replace(/^동덕여자대학교 /,''):DOCT;
   {const pt=c=>!c[0]?1:c[0].startsWith('부록')?3:(+c[0]<=4?1:+c[0]<=14?2:4),PN={1:'<span>PART 1</span>전공·교양 이수',2:'<span>PART 2</span>수강신청',4:'<span>PART 3</span>동덕생활 꿀팁',3:'부록'};
    const it=(c,j)=>`<li><a href="#${c[2]}"${j===i?' aria-current="page"':''}>${c[0]?`<i>${c[0]}</i>`:''}${c[1]}</a></li>`;
-   idx.innerHTML=it(CH[0],0).replace('<li>','<li class="ix0">')+[1,2,3].map(gs=>`<li class="ixg">${[].concat(gs).map(g=>`<p class="ixh">${PN[g]}</p><ol>${CH.map((c,j)=>j&&pt(c)===g?it(c,j):'').join('')}</ol>`).join('')}</li>`).join('');}
+   idx.innerHTML=it(CH[0],0).replace('<li>','<li class="ix0">')+[1,2,3].map(gs=>`<li class="ixg">${[].concat(gs).map(g=>`<p class="ixh">${PN[g]}</p><ol>${CH.map((c,j)=>j&&pt(c)===g?it(c,j):'').join('')}${g===3?EXT:''}</ol>`).join('')}</li>`).join('');}
   ixc.innerHTML=(CH[i][0]?`<i>${CH[i][0]}</i>`:'')+CH[i][1];
   ixn.innerHTML=pgA(i?CH[i-1]:null,'pv')+pgA(CH[i+1]||CH[0],'nx');
   {const pg=document.getElementById(CH[i][3])?.querySelector('nav.pager');const cd=(c,d)=>c?`<a class="${d}" href="#${c[2]}"><small>${d==='pv'?'← 이전 장':'다음 장 →'}</small><span>${c[0]?`<i>${c[0]}</i>`:''}${c[1]}</span></a>`:'';if(pg)pg.innerHTML=cd(i?CH[i-1]:null,'pv')+cd(CH[i+1]||CH[0],'nx')}  // 장 아래 이전·다음 카드 다시 살림(사용자 요청 2026-12-06)
