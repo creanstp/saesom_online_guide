@@ -1421,15 +1421,14 @@ body .ixx a i{display:inline-flex;align-items:center;justify-content:flex-start;
    <li><span class="lab">핵심교양</span>모든 신입생(미래인재융합대학, International College 제외)은 이번 1학기에 <b class="kq">진로탐색과역량개발</b>을 수강해야 합니다.
     <p class="fn"><b class="kq">진로탐색과역량개발</b>은 대학 본부에서 일괄적으로 사전 수강신청을 입력하므로, 학생이 별도로 수강신청할 필요는 없습니다.</p>
     <p class="fn"><b class="kq">진로탐색과역량개발</b>은 온라인 과정 및 활동이므로 별도의 요일과 교시가 없습니다.</p></li>
+   <li><span class="lab">핵심교양</span><b class="kq">AI기초이해와활용</b>(2학점, P/F)도 교양필수(핵심교양) 교과목입니다.
+    <p class="fn"><b style="color:#d0021b">수강 학기와 수강 방법은 추후 안내 예정입니다.</b></p></li>
    <li><span class="lab">기초교양-교양국어</span>인문대학, 사회과학대학, 경영대학, 자연정보과학대학, 약학대학, 문화지식융합대학 학생들은 이번 1학기에 ‘교양국어’ 3과목 중 하나를 선택하여 수강신청해야 합니다.
     <p class="fn">교양국어는 <b class="kq">이슈토론과아카데믹글쓰기</b>, <b class="kq">텍스트이해와크리에이션</b>, <b class="kq">퍼스널브랜딩과스토리텔링</b> 중 원하는 과목의 원하는 분반을 선택하여 직접 수강신청하면 됩니다.</p>
     <p class="fn">예술대학, 디자인이노베이션대학, 공연예술대학, 전공자율선택제학부 학생들은 2학기에 수강합니다.</p></li>
    <li><span class="lab">기초교양-교양영어</span>예술대학, 디자인이노베이션대학, 공연예술대학, 전공자율선택제학부 학생들은 이번 1학기에 <b class="kq">Real-Life English</b>를 수강해야 합니다.
     <p class="fn">교양영어는 대학 본부에서 일괄적으로 사전 수강신청을 입력하므로, 학생이 별도로 수강신청할 필요는 없습니다. 본인이 배정받은 시간은 맨 위 <span class="ttc"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M2.5 7.8h15M7.5 7.8v9.2M12.5 7.8v9.2M6.5 2v3M13.5 2v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>강의시간표</span> 버튼이나 수강신청 사이트에서 확인할 수 있습니다.</p>
     <p class="fn">인문대학, 사회과학대학, 경영대학, 자연정보과학대학, 약학대학, 문화지식융합대학 학생들은 2학기에 수강합니다.</p></li>
-   <li><span class="lab">기초교양-AI와SW</span>모든 신입생(미래인재융합대학, International College 제외)은 학기 구분 없이 개인별로 자유롭게 원하는 과목 수강신청을 하면 됩니다.
-    <p class="fn">AI와SW는 <button type="button" class="pki" aria-haspopup="dialog" data-n="AI와SW">편성 과목 15과목<span class="car" aria-hidden="true"></span></button> 중 원하는 과목의 원하는 학기-분반을 선택하여 직접 수강신청하면 됩니다.</p>
-    <p class="fn">1학년 내에 이수하는 것을 권장하나, 졸업 전까지만 이수하면 됩니다.</p></li>
   </ul></div></article>
  <article class="qa"><h3>「동덕ARETE」 또는 「Real-Life English」에서 일괄적으로 사전 수강신청되어 배정된 분반이 마음에 들지 않습니다. 변경이 가능한가요?</h3><div class="a">
   <p>사전 수강신청된 교과목의 분반은 다른 분반으로 변경할 수 없습니다.</p></div></article>
@@ -2008,8 +2007,8 @@ body .ixx a i{display:inline-flex;align-items:center;justify-content:flex-start;
  ($('#aisw')||{}).innerHTML=['AI로읽는차이나','AI시대의지성탐구','AI와떠나는프랑스어여행','AI의철학','생성형AI의이해와활용','ICT기초와프로그래밍','AI시대의안전한디지털동행','AI와함께하는데이터활용','SW와AI서비스기초','AI와기호논리학','AI시대의교육','세상을바꾸는인공지능의이해와활용','인공지능과미래사회','컴퓨팅사고력기르기(OCU)','챗GPT의이해와활용(OCU)'].map(x=>`<li>${x}</li>`).join('');
  // 02 소속 대학별 교양필수 (아래 문답 내용을 대학별로 모은 것)
  const AUTO='본부에서 일괄 사전 수강신청',SELF='직접 수강신청';
- const GA={now:[['진로탐색과역량개발 (P/F)',AUTO],['교양국어 3과목 중 1과목 (3학점)',SELF]],any:[['AI와SW 15과목 중 1과목 (3학점)',SELF+' · 졸업 전까지']],later:[['동덕ARETE (3학점)',AUTO],['Real-Life English (3학점)',AUTO]]};
- const GB={now:[['동덕ARETE (3학점)',AUTO],['진로탐색과역량개발 (P/F)',AUTO],['Real-Life English (3학점)',AUTO]],any:[['AI와SW 15과목 중 1과목 (3학점)',SELF+' · 졸업 전까지']],later:[['교양국어 3과목 중 1과목 (3학점)',SELF]]};
+ const GA={now:[['진로탐색과역량개발 (P/F)',AUTO],['교양국어 3과목 중 1과목 (3학점)',SELF]],any:[],later:[['동덕ARETE (3학점)',AUTO],['Real-Life English (3학점)',AUTO]]};
+ const GB={now:[['동덕ARETE (3학점)',AUTO],['진로탐색과역량개발 (P/F)',AUTO],['Real-Life English (3학점)',AUTO]],any:[],later:[['교양국어 3과목 중 1과목 (3학점)',SELF]]};
  const GC={now:[],any:[],later:[['동덕ARETE (3학점)',AUTO]]};
  const COL=[['인문대학',GA],['사회과학대학',GA],['경영대학',GA],['자연정보과학대학',GA],['약학대학',GA],['예술대학',GB],['디자인이노베이션대학',GB],['공연예술대학',GB],['문화지식융합대학',GA],['미래인재융합대학',GC],['International College',GC],['전공자율선택제학부',GB]];
  const li=a=>a.length?`<ul>${a.map(([t,s])=>`<li>${t}<small>${s}</small></li>`).join('')}</ul>`:'<p class="none">없음</p>';
